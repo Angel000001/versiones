@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  background-color: #0077b6;
+  color: white;
+  padding: 20px;
+  margin: 0;
+}
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px;
+  gap: 20px;
+}
+
+.materia {
+  background-color: white;
+  border-radius: 10px;
+  width: 250px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.materia:hover {
+  transform: scale(1.05);
+}
+
+.materia img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.materia h2 {
+  color: #023e8a;
+  margin: 10px 0 5px;
+}
+
+.materia p {
+  font-size: 14px;
+  color: #333;
+}
